@@ -1,0 +1,9 @@
+.env
+auth.json
+memories/
+sessions/
+logs/
+state.db*
+workspace/
+*_cache/
+.DS_Store

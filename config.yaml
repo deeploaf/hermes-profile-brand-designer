@@ -1,0 +1,16 @@
+model:
+  default: gpt-5.5
+  provider: openai-codex
+  base_url: https://chatgpt.com/backend-api/codex
+toolsets:
+  - all
+agent:
+  max_turns: 60
+  reasoning_effort: medium
+terminal:
+  backend: local
+  timeout: 180
+compression:
+  enabled: true
+  threshold: 0.85
+  target_ratio: 0.2

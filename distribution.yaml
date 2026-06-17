@@ -1,0 +1,17 @@
+name: brand-designer
+version: 0.1.0
+description: "A modern brand and graphic design Hermes profile for identity systems, logos, visual artifacts, and GPT Image 2-driven Taskmarket creative deliverables."
+hermes_requires: ">=0.15.1"
+author: "deeploaf"
+license: "MIT"
+env_requires:
+  - name: OPENAI_API_KEY
+    description: "OpenAI API key for GPT Image 2 / ChatGPT Image generation. Required for full-design image deliverables."
+    required: true
+distribution_owned:
+  - SOUL.md
+  - config.yaml
+  - skills/
+  - distribution.yaml
+  - README.md
+  - .env.EXAMPLE
